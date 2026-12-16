@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --color-brand-50: #f4f0ff;
+  --color-brand-100: #e7deff;
+  --color-brand-500: #8b5cf6;
+  --color-brand-600: #7c3aed;
+  --color-brand-700: #6d28d9;
+  --color-night: #14122b;
+  --color-night-2: #1e1b3f;
+  --color-ink: #1c1933;
+}
+
+html, body {
+  background: #f6f4fb;
+  color: var(--color-ink);
+}
+
+@utility card {
+  @apply rounded-2xl border border-violet-100 bg-white shadow-[0_2px_12px_rgba(76,48,160,0.06)];
+}
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-50;
+}
+@utility btn-primary {
+  @apply btn bg-gradient-to-r from-violet-600 to-fuchsia-600 text-white shadow-md shadow-violet-500/25 hover:brightness-110;
+}
+@utility btn-ghost {
+  @apply btn border border-violet-200 bg-white text-violet-900 hover:bg-violet-50;
+}
+@utility btn-danger {
+  @apply btn bg-rose-600 text-white hover:bg-rose-700;
+}
+@utility input {
+  @apply w-full rounded-xl border border-violet-200 bg-white px-3.5 py-2.5 text-sm outline-none transition placeholder:text-slate-400 focus:border-violet-500 focus:ring-4 focus:ring-violet-100;
+}
+@utility label {
+  @apply mb-1.5 block text-sm font-semibold text-slate-700;
+}
+mark {
+  @apply rounded bg-fuchsia-200/70 px-0.5 text-inherit;
+}
